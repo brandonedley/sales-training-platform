@@ -1,0 +1,750 @@
+{
+	"version": "2025-07-22T14:36:00.462Z",
+	"baseUrl": "https://svelte.dev",
+	"docs": [
+		{
+			"section": "introduction",
+			"name": "overview",
+			"filename": "svelte5-overview.txt",
+			"status": "success",
+			"path": "/docs/svelte/overview",
+			"timestamp": "2025-07-22T14:36:01.087Z",
+			"size": 942
+		},
+		{
+			"section": "introduction",
+			"name": "getting-started",
+			"filename": "svelte5-getting-started.txt",
+			"status": "success",
+			"path": "/docs/svelte/getting-started",
+			"timestamp": "2025-07-22T14:36:02.931Z",
+			"size": 1821
+		},
+		{
+			"section": "introduction",
+			"name": "svelte-files",
+			"filename": "svelte5-svelte-files.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-files",
+			"timestamp": "2025-07-22T14:36:04.509Z",
+			"size": 2254
+		},
+		{
+			"section": "introduction",
+			"name": "svelte-js-files",
+			"filename": "svelte5-svelte-js-files.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-js-files",
+			"timestamp": "2025-07-22T14:36:06.316Z",
+			"size": 426
+		},
+		{
+			"section": "runes",
+			"name": "what-are-runes",
+			"filename": "svelte5-what-are-runes.txt",
+			"status": "success",
+			"path": "/docs/svelte/what-are-runes",
+			"timestamp": "2025-07-22T14:36:07.948Z",
+			"size": 813
+		},
+		{
+			"section": "runes",
+			"name": "state",
+			"filename": "svelte5-state.txt",
+			"status": "success",
+			"path": "/docs/svelte/$state",
+			"timestamp": "2025-07-22T14:36:09.689Z",
+			"size": 8992
+		},
+		{
+			"section": "runes",
+			"name": "derived",
+			"filename": "svelte5-derived.txt",
+			"status": "success",
+			"path": "/docs/svelte/$derived",
+			"timestamp": "2025-07-22T14:36:11.266Z",
+			"size": 4923
+		},
+		{
+			"section": "runes",
+			"name": "effect",
+			"filename": "svelte5-effect.txt",
+			"status": "success",
+			"path": "/docs/svelte/$effect",
+			"timestamp": "2025-07-22T14:36:13.069Z",
+			"size": 14670
+		},
+		{
+			"section": "runes",
+			"name": "props",
+			"filename": "svelte5-props.txt",
+			"status": "success",
+			"path": "/docs/svelte/$props",
+			"timestamp": "2025-07-22T14:36:14.911Z",
+			"size": 7138
+		},
+		{
+			"section": "runes",
+			"name": "bindable",
+			"filename": "svelte5-bindable.txt",
+			"status": "success",
+			"path": "/docs/svelte/$bindable",
+			"timestamp": "2025-07-22T14:36:16.754Z",
+			"size": 1952
+		},
+		{
+			"section": "runes",
+			"name": "inspect",
+			"filename": "svelte5-inspect.txt",
+			"status": "success",
+			"path": "/docs/svelte/$inspect",
+			"timestamp": "2025-07-22T14:36:18.331Z",
+			"size": 2620
+		},
+		{
+			"section": "runes",
+			"name": "host",
+			"filename": "svelte5-host.txt",
+			"status": "success",
+			"path": "/docs/svelte/$host",
+			"timestamp": "2025-07-22T14:36:19.935Z",
+			"size": 1236
+		},
+		{
+			"section": "template-syntax",
+			"name": "basic-markup",
+			"filename": "svelte5-basic-markup.txt",
+			"status": "success",
+			"path": "/docs/svelte/basic-markup",
+			"timestamp": "2025-07-22T14:36:21.908Z",
+			"size": 7515
+		},
+		{
+			"section": "template-syntax",
+			"name": "if",
+			"filename": "svelte5-if.txt",
+			"status": "success",
+			"path": "/docs/svelte/if",
+			"timestamp": "2025-07-22T14:36:23.554Z",
+			"size": 709
+		},
+		{
+			"section": "template-syntax",
+			"name": "each",
+			"filename": "svelte5-each.txt",
+			"status": "success",
+			"path": "/docs/svelte/each",
+			"timestamp": "2025-07-22T14:36:25.099Z",
+			"size": 3087
+		},
+		{
+			"section": "template-syntax",
+			"name": "key",
+			"filename": "svelte5-key.txt",
+			"status": "success",
+			"path": "/docs/svelte/key",
+			"timestamp": "2025-07-22T14:36:27.199Z",
+			"size": 441
+		},
+		{
+			"section": "template-syntax",
+			"name": "await",
+			"filename": "svelte5-await.txt",
+			"status": "success",
+			"path": "/docs/svelte/await",
+			"timestamp": "2025-07-22T14:36:28.776Z",
+			"size": 1990
+		},
+		{
+			"section": "template-syntax",
+			"name": "snippet",
+			"filename": "svelte5-snippet.txt",
+			"status": "success",
+			"path": "/docs/svelte/snippet",
+			"timestamp": "2025-07-22T14:36:30.885Z",
+			"size": 10441
+		},
+		{
+			"section": "template-syntax",
+			"name": "render",
+			"filename": "svelte5-render.txt",
+			"status": "success",
+			"path": "/docs/svelte/@render",
+			"timestamp": "2025-07-22T14:36:32.727Z",
+			"size": 756
+		},
+		{
+			"section": "template-syntax",
+			"name": "html",
+			"filename": "svelte5-html.txt",
+			"status": "success",
+			"path": "/docs/svelte/@html",
+			"timestamp": "2025-07-22T14:36:34.579Z",
+			"size": 1141
+		},
+		{
+			"section": "template-syntax",
+			"name": "attach",
+			"filename": "svelte5-attach.txt",
+			"status": "success",
+			"path": "/docs/svelte/@attach",
+			"timestamp": "2025-07-22T14:36:36.156Z",
+			"size": 7970
+		},
+		{
+			"section": "template-syntax",
+			"name": "const",
+			"filename": "svelte5-const.txt",
+			"status": "success",
+			"path": "/docs/svelte/@const",
+			"timestamp": "2025-07-22T14:36:37.908Z",
+			"size": 333
+		},
+		{
+			"section": "template-syntax",
+			"name": "debug",
+			"filename": "svelte5-debug.txt",
+			"status": "success",
+			"path": "/docs/svelte/@debug",
+			"timestamp": "2025-07-22T14:36:39.793Z",
+			"size": 779
+		},
+		{
+			"section": "template-syntax",
+			"name": "bind",
+			"filename": "svelte5-bind.txt",
+			"status": "success",
+			"path": "/docs/svelte/bind",
+			"timestamp": "2025-07-22T14:36:41.643Z",
+			"size": 15183
+		},
+		{
+			"section": "template-syntax",
+			"name": "use",
+			"filename": "svelte5-use.txt",
+			"status": "success",
+			"path": "/docs/svelte/use",
+			"timestamp": "2025-07-22T14:36:43.486Z",
+			"size": 1982
+		},
+		{
+			"section": "template-syntax",
+			"name": "transition",
+			"filename": "svelte5-transition.txt",
+			"status": "success",
+			"path": "/docs/svelte/transition",
+			"timestamp": "2025-07-22T14:36:45.053Z",
+			"size": 5095
+		},
+		{
+			"section": "template-syntax",
+			"name": "in-and-out",
+			"filename": "svelte5-in-and-out.txt",
+			"status": "success",
+			"path": "/docs/svelte/in-and-out",
+			"timestamp": "2025-07-22T14:36:47.165Z",
+			"size": 646
+		},
+		{
+			"section": "template-syntax",
+			"name": "animate",
+			"filename": "svelte5-animate.txt",
+			"status": "success",
+			"path": "/docs/svelte/animate",
+			"timestamp": "2025-07-22T14:36:48.741Z",
+			"size": 3806
+		},
+		{
+			"section": "template-syntax",
+			"name": "style",
+			"filename": "svelte5-style.txt",
+			"status": "success",
+			"path": "/docs/svelte/style",
+			"timestamp": "2025-07-22T14:36:50.549Z",
+			"size": 956
+		},
+		{
+			"section": "template-syntax",
+			"name": "class",
+			"filename": "svelte5-class.txt",
+			"status": "success",
+			"path": "/docs/svelte/class",
+			"timestamp": "2025-07-22T14:36:52.117Z",
+			"size": 3044
+		},
+		{
+			"section": "template-syntax",
+			"name": "await-expressions",
+			"filename": "svelte5-await-expressions.txt",
+			"status": "success",
+			"path": "/docs/svelte/await-expressions",
+			"timestamp": "2025-07-22T14:36:53.907Z",
+			"size": 5721
+		},
+		{
+			"section": "styling",
+			"name": "scoped-styles",
+			"filename": "svelte5-scoped-styles.txt",
+			"status": "success",
+			"path": "/docs/svelte/scoped-styles",
+			"timestamp": "2025-07-22T14:36:55.767Z",
+			"size": 1455
+		},
+		{
+			"section": "styling",
+			"name": "global-styles",
+			"filename": "svelte5-global-styles.txt",
+			"status": "success",
+			"path": "/docs/svelte/global-styles",
+			"timestamp": "2025-07-22T14:36:57.340Z",
+			"size": 1532
+		},
+		{
+			"section": "styling",
+			"name": "custom-properties",
+			"filename": "svelte5-custom-properties.txt",
+			"status": "success",
+			"path": "/docs/svelte/custom-properties",
+			"timestamp": "2025-07-22T14:36:59.145Z",
+			"size": 1428
+		},
+		{
+			"section": "styling",
+			"name": "nested-style-elements",
+			"filename": "svelte5-nested-style-elements.txt",
+			"status": "success",
+			"path": "/docs/svelte/nested-style-elements",
+			"timestamp": "2025-07-22T14:37:00.730Z",
+			"size": 465
+		},
+		{
+			"section": "special-elements",
+			"name": "svelte-boundary",
+			"filename": "svelte5-svelte-boundary.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-boundary",
+			"timestamp": "2025-07-22T14:37:02.832Z",
+			"size": 3967
+		},
+		{
+			"section": "special-elements",
+			"name": "svelte-window",
+			"filename": "svelte5-svelte-window.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-window",
+			"timestamp": "2025-07-22T14:37:04.675Z",
+			"size": 1206
+		},
+		{
+			"section": "special-elements",
+			"name": "svelte-document",
+			"filename": "svelte5-svelte-document.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-document",
+			"timestamp": "2025-07-22T14:37:06.524Z",
+			"size": 691
+		},
+		{
+			"section": "special-elements",
+			"name": "svelte-body",
+			"filename": "svelte5-svelte-body.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-body",
+			"timestamp": "2025-07-22T14:37:08.090Z",
+			"size": 552
+		},
+		{
+			"section": "special-elements",
+			"name": "svelte-head",
+			"filename": "svelte5-svelte-head.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-head",
+			"timestamp": "2025-07-22T14:37:09.844Z",
+			"size": 545
+		},
+		{
+			"section": "special-elements",
+			"name": "svelte-element",
+			"filename": "svelte5-svelte-element.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-element",
+			"timestamp": "2025-07-22T14:37:11.747Z",
+			"size": 1165
+		},
+		{
+			"section": "special-elements",
+			"name": "svelte-options",
+			"filename": "svelte5-svelte-options.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-options",
+			"timestamp": "2025-07-22T14:37:13.322Z",
+			"size": 1505
+		},
+		{
+			"section": "runtime",
+			"name": "stores",
+			"filename": "svelte5-stores.txt",
+			"status": "success",
+			"path": "/docs/svelte/stores",
+			"timestamp": "2025-07-22T14:37:15.126Z",
+			"size": 10209
+		},
+		{
+			"section": "runtime",
+			"name": "context",
+			"filename": "svelte5-context.txt",
+			"status": "success",
+			"path": "/docs/svelte/context",
+			"timestamp": "2025-07-22T14:37:16.968Z",
+			"size": 4005
+		},
+		{
+			"section": "runtime",
+			"name": "lifecycle-hooks",
+			"filename": "svelte5-lifecycle-hooks.txt",
+			"status": "success",
+			"path": "/docs/svelte/lifecycle-hooks",
+			"timestamp": "2025-07-22T14:37:19.419Z",
+			"size": 7850
+		},
+		{
+			"section": "runtime",
+			"name": "imperative-component-api",
+			"filename": "svelte5-imperative-component-api.txt",
+			"status": "success",
+			"path": "/docs/svelte/imperative-component-api",
+			"timestamp": "2025-07-22T14:37:21.263Z",
+			"size": 2637
+		},
+		{
+			"section": "misc",
+			"name": "testing",
+			"filename": "svelte5-testing.txt",
+			"status": "success",
+			"path": "/docs/svelte/testing",
+			"timestamp": "2025-07-22T14:37:23.114Z",
+			"size": 8621
+		},
+		{
+			"section": "misc",
+			"name": "typescript",
+			"filename": "svelte5-typescript.txt",
+			"status": "success",
+			"path": "/docs/svelte/typescript",
+			"timestamp": "2025-07-22T14:37:24.697Z",
+			"size": 9950
+		},
+		{
+			"section": "misc",
+			"name": "custom-elements",
+			"filename": "svelte5-custom-elements.txt",
+			"status": "success",
+			"path": "/docs/svelte/custom-elements",
+			"timestamp": "2025-07-22T14:37:26.487Z",
+			"size": 8155
+		},
+		{
+			"section": "misc",
+			"name": "v4-migration-guide",
+			"filename": "svelte5-v4-migration-guide.txt",
+			"status": "success",
+			"path": "/docs/svelte/v4-migration-guide",
+			"timestamp": "2025-07-22T14:37:28.333Z",
+			"size": 12149
+		},
+		{
+			"section": "misc",
+			"name": "v5-migration-guide",
+			"filename": "svelte5-v5-migration-guide.txt",
+			"status": "success",
+			"path": "/docs/svelte/v5-migration-guide",
+			"timestamp": "2025-07-22T14:37:29.910Z",
+			"size": 43157
+		},
+		{
+			"section": "misc",
+			"name": "faq",
+			"filename": "svelte5-faq.txt",
+			"status": "success",
+			"path": "/docs/svelte/faq",
+			"timestamp": "2025-07-22T14:37:31.461Z",
+			"size": 10265
+		},
+		{
+			"section": "reference",
+			"name": "svelte",
+			"filename": "svelte5-svelte.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte",
+			"timestamp": "2025-07-22T14:37:33.315Z",
+			"size": 21006
+		},
+		{
+			"section": "reference",
+			"name": "svelte-action",
+			"filename": "svelte5-svelte-action.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-action",
+			"timestamp": "2025-07-22T14:37:35.393Z",
+			"size": 2560
+		},
+		{
+			"section": "reference",
+			"name": "svelte-animate",
+			"filename": "svelte5-svelte-animate.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-animate",
+			"timestamp": "2025-07-22T14:37:38.205Z",
+			"size": 1688
+		},
+		{
+			"section": "reference",
+			"name": "svelte-attachments",
+			"filename": "svelte5-svelte-attachments.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-attachments",
+			"timestamp": "2025-07-22T14:37:39.772Z",
+			"size": 2383
+		},
+		{
+			"section": "reference",
+			"name": "svelte-compiler",
+			"filename": "svelte5-svelte-compiler.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-compiler",
+			"timestamp": "2025-07-22T14:37:41.557Z",
+			"size": 28326
+		},
+		{
+			"section": "reference",
+			"name": "svelte-easing",
+			"filename": "svelte5-svelte-easing.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-easing",
+			"timestamp": "2025-07-22T14:37:43.151Z",
+			"size": 3406
+		},
+		{
+			"section": "reference",
+			"name": "svelte-events",
+			"filename": "svelte5-svelte-events.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-events",
+			"timestamp": "2025-07-22T14:37:44.738Z",
+			"size": 1660
+		},
+		{
+			"section": "reference",
+			"name": "svelte-legacy",
+			"filename": "svelte5-svelte-legacy.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-legacy",
+			"timestamp": "2025-07-22T14:37:46.350Z",
+			"size": 5035
+		},
+		{
+			"section": "reference",
+			"name": "svelte-motion",
+			"filename": "svelte5-svelte-motion.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-motion",
+			"timestamp": "2025-07-22T14:37:47.905Z",
+			"size": 8036
+		},
+		{
+			"section": "reference",
+			"name": "svelte-reactivity-window",
+			"filename": "svelte5-svelte-reactivity-window.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-reactivity-window",
+			"timestamp": "2025-07-22T14:37:49.561Z",
+			"size": 3751
+		},
+		{
+			"section": "reference",
+			"name": "svelte-reactivity",
+			"filename": "svelte5-svelte-reactivity.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-reactivity",
+			"timestamp": "2025-07-22T14:37:51.368Z",
+			"size": 9889
+		},
+		{
+			"section": "reference",
+			"name": "svelte-server",
+			"filename": "svelte5-svelte-server.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-server",
+			"timestamp": "2025-07-22T14:37:52.912Z",
+			"size": 970
+		},
+		{
+			"section": "reference",
+			"name": "svelte-store",
+			"filename": "svelte5-svelte-store.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-store",
+			"timestamp": "2025-07-22T14:37:54.651Z",
+			"size": 3794
+		},
+		{
+			"section": "reference",
+			"name": "svelte-transition",
+			"filename": "svelte5-svelte-transition.txt",
+			"status": "success",
+			"path": "/docs/svelte/svelte-transition",
+			"timestamp": "2025-07-22T14:37:56.274Z",
+			"size": 8197
+		},
+		{
+			"section": "reference",
+			"name": "compiler-errors",
+			"filename": "svelte5-compiler-errors.txt",
+			"status": "success",
+			"path": "/docs/svelte/compiler-errors",
+			"timestamp": "2025-07-22T14:37:57.927Z",
+			"size": 22244
+		},
+		{
+			"section": "reference",
+			"name": "compiler-warnings",
+			"filename": "svelte5-compiler-warnings.txt",
+			"status": "success",
+			"path": "/docs/svelte/compiler-warnings",
+			"timestamp": "2025-07-22T14:37:59.701Z",
+			"size": 30460
+		},
+		{
+			"section": "reference",
+			"name": "runtime-errors",
+			"filename": "svelte5-runtime-errors.txt",
+			"status": "success",
+			"path": "/docs/svelte/runtime-errors",
+			"timestamp": "2025-07-22T14:38:01.510Z",
+			"size": 11499
+		},
+		{
+			"section": "reference",
+			"name": "runtime-warnings",
+			"filename": "svelte5-runtime-warnings.txt",
+			"status": "success",
+			"path": "/docs/svelte/runtime-warnings",
+			"timestamp": "2025-07-22T14:38:03.355Z",
+			"size": 13076
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-overview",
+			"filename": "svelte5-legacy-overview.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-overview",
+			"timestamp": "2025-07-22T14:38:05.193Z",
+			"size": 949
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-let",
+			"filename": "svelte5-legacy-let.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-let",
+			"timestamp": "2025-07-22T14:38:06.766Z",
+			"size": 916
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-reactive-assignments",
+			"filename": "svelte5-legacy-reactive-assignments.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-reactive-assignments",
+			"timestamp": "2025-07-22T14:38:08.571Z",
+			"size": 2457
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-export-let",
+			"filename": "svelte5-legacy-export-let.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-export-let",
+			"timestamp": "2025-07-22T14:38:10.218Z",
+			"size": 1784
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-props-and-restprops",
+			"filename": "svelte5-legacy-props-and-restprops.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-$$props-and-$$restProps",
+			"timestamp": "2025-07-22T14:38:12.230Z",
+			"size": 887
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-on",
+			"filename": "svelte5-legacy-on.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-on",
+			"timestamp": "2025-07-22T14:38:13.837Z",
+			"size": 3634
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-slots",
+			"filename": "svelte5-legacy-slots.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-slots",
+			"timestamp": "2025-07-22T14:38:15.637Z",
+			"size": 2750
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-slots-prop",
+			"filename": "svelte5-legacy-slots-prop.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-$$slots",
+			"timestamp": "2025-07-22T14:38:17.786Z",
+			"size": 719
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-svelte-fragment",
+			"filename": "svelte5-legacy-svelte-fragment.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-svelte-fragment",
+			"timestamp": "2025-07-22T14:38:19.672Z",
+			"size": 749
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-svelte-component",
+			"filename": "svelte5-legacy-svelte-component.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-svelte-component",
+			"timestamp": "2025-07-22T14:38:21.476Z",
+			"size": 473
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-svelte-self",
+			"filename": "svelte5-legacy-svelte-self.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-svelte-self",
+			"timestamp": "2025-07-22T14:38:23.049Z",
+			"size": 724
+		},
+		{
+			"section": "legacy-apis",
+			"name": "legacy-component-api",
+			"filename": "svelte5-legacy-component-api.txt",
+			"status": "success",
+			"path": "/docs/svelte/legacy-component-api",
+			"timestamp": "2025-07-22T14:38:24.864Z",
+			"size": 6425
+		}
+	],
+	"failed": [],
+	"statistics": {
+		"total": 82,
+		"successful": 82,
+		"failed": 0
+	}
+}

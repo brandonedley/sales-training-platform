@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+/* Brand Colors */
+:root {
+	--brand-primary: #ef4423;
+	--brand-primary-dark: #dd2e17;
+	--brand-primary-light: #f7775d;
+	--brand-text: #141414;
+	--brand-text-secondary: #525252;
+}
+
+/* Custom brand color utilities */
+@layer utilities {
+	.bg-brand {
+		background-color: var(--brand-primary);
+	}
+	.bg-brand-dark {
+		background-color: var(--brand-primary-dark);
+	}
+	.text-brand {
+		color: var(--brand-primary);
+	}
+	.border-brand {
+		border-color: var(--brand-primary);
+	}
+	.hover\:bg-brand-dark:hover {
+		background-color: var(--brand-primary-dark);
+	}
+}

@@ -1,0 +1,588 @@
+{
+	"version": "2025-07-22T14:42:41.084Z",
+	"baseUrl": "https://svelte.dev",
+	"docs": [
+		{
+			"section": "getting-started",
+			"name": "introduction",
+			"filename": "sveltekit-introduction.txt",
+			"status": "success",
+			"path": "/docs/kit/introduction",
+			"timestamp": "2025-07-22T14:42:41.233Z",
+			"size": 2676
+		},
+		{
+			"section": "getting-started",
+			"name": "creating-a-project",
+			"filename": "sveltekit-creating-a-project.txt",
+			"status": "success",
+			"path": "/docs/kit/creating-a-project",
+			"timestamp": "2025-07-22T14:42:42.935Z",
+			"size": 1181
+		},
+		{
+			"section": "getting-started",
+			"name": "project-types",
+			"filename": "sveltekit-project-types.txt",
+			"status": "success",
+			"path": "/docs/kit/project-types",
+			"timestamp": "2025-07-22T14:42:44.736Z",
+			"size": 6938
+		},
+		{
+			"section": "getting-started",
+			"name": "project-structure",
+			"filename": "sveltekit-project-structure.txt",
+			"status": "success",
+			"path": "/docs/kit/project-structure",
+			"timestamp": "2025-07-22T14:42:46.589Z",
+			"size": 4685
+		},
+		{
+			"section": "getting-started",
+			"name": "web-standards",
+			"filename": "sveltekit-web-standards.txt",
+			"status": "success",
+			"path": "/docs/kit/web-standards",
+			"timestamp": "2025-07-22T14:42:48.226Z",
+			"size": 5413
+		},
+		{
+			"section": "core-concepts",
+			"name": "routing",
+			"filename": "sveltekit-routing.txt",
+			"status": "success",
+			"path": "/docs/kit/routing",
+			"timestamp": "2025-07-22T14:42:50.071Z",
+			"size": 17167
+		},
+		{
+			"section": "core-concepts",
+			"name": "load",
+			"filename": "sveltekit-load.txt",
+			"status": "success",
+			"path": "/docs/kit/load",
+			"timestamp": "2025-07-22T14:42:51.862Z",
+			"size": 31372
+		},
+		{
+			"section": "core-concepts",
+			"name": "form-actions",
+			"filename": "sveltekit-form-actions.txt",
+			"status": "success",
+			"path": "/docs/kit/form-actions",
+			"timestamp": "2025-07-22T14:42:53.656Z",
+			"size": 17150
+		},
+		{
+			"section": "core-concepts",
+			"name": "page-options",
+			"filename": "sveltekit-page-options.txt",
+			"status": "success",
+			"path": "/docs/kit/page-options",
+			"timestamp": "2025-07-22T14:42:55.505Z",
+			"size": 12968
+		},
+		{
+			"section": "core-concepts",
+			"name": "state-management",
+			"filename": "sveltekit-state-management.txt",
+			"status": "success",
+			"path": "/docs/kit/state-management",
+			"timestamp": "2025-07-22T14:42:57.140Z",
+			"size": 7948
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "building-your-app",
+			"filename": "sveltekit-building-your-app.txt",
+			"status": "success",
+			"path": "/docs/kit/building-your-app",
+			"timestamp": "2025-07-22T14:42:58.834Z",
+			"size": 1300
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapters",
+			"filename": "sveltekit-adapters.txt",
+			"status": "success",
+			"path": "/docs/kit/adapters",
+			"timestamp": "2025-07-22T14:43:00.668Z",
+			"size": 1655
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapter-auto",
+			"filename": "sveltekit-adapter-auto.txt",
+			"status": "success",
+			"path": "/docs/kit/adapter-auto",
+			"timestamp": "2025-07-22T14:43:02.569Z",
+			"size": 1662
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapter-node",
+			"filename": "sveltekit-adapter-node.txt",
+			"status": "success",
+			"path": "/docs/kit/adapter-node",
+			"timestamp": "2025-07-22T14:43:04.205Z",
+			"size": 13148
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapter-static",
+			"filename": "sveltekit-adapter-static.txt",
+			"status": "success",
+			"path": "/docs/kit/adapter-static",
+			"timestamp": "2025-07-22T14:43:05.953Z",
+			"size": 5435
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "single-page-apps",
+			"filename": "sveltekit-single-page-apps.txt",
+			"status": "success",
+			"path": "/docs/kit/single-page-apps",
+			"timestamp": "2025-07-22T14:43:07.797Z",
+			"size": 2438
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapter-cloudflare",
+			"filename": "sveltekit-adapter-cloudflare.txt",
+			"status": "success",
+			"path": "/docs/kit/adapter-cloudflare",
+			"timestamp": "2025-07-22T14:43:09.641Z",
+			"size": 11079
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapter-cloudflare-workers",
+			"filename": "sveltekit-adapter-cloudflare-workers.txt",
+			"status": "success",
+			"path": "/docs/kit/adapter-cloudflare-workers",
+			"timestamp": "2025-07-22T14:43:11.478Z",
+			"size": 5812
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapter-netlify",
+			"filename": "sveltekit-adapter-netlify.txt",
+			"status": "success",
+			"path": "/docs/kit/adapter-netlify",
+			"timestamp": "2025-07-22T14:43:13.424Z",
+			"size": 6588
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "adapter-vercel",
+			"filename": "sveltekit-adapter-vercel.txt",
+			"status": "success",
+			"path": "/docs/kit/adapter-vercel",
+			"timestamp": "2025-07-22T14:43:15.472Z",
+			"size": 10281
+		},
+		{
+			"section": "build-and-deploy",
+			"name": "writing-adapters",
+			"filename": "sveltekit-writing-adapters.txt",
+			"status": "success",
+			"path": "/docs/kit/writing-adapters",
+			"timestamp": "2025-07-22T14:43:17.326Z",
+			"size": 2683
+		},
+		{
+			"section": "advanced",
+			"name": "advanced-routing",
+			"filename": "sveltekit-advanced-routing.txt",
+			"status": "success",
+			"path": "/docs/kit/advanced-routing",
+			"timestamp": "2025-07-22T14:43:19.171Z",
+			"size": 11025
+		},
+		{
+			"section": "advanced",
+			"name": "hooks",
+			"filename": "sveltekit-hooks.txt",
+			"status": "success",
+			"path": "/docs/kit/hooks",
+			"timestamp": "2025-07-22T14:43:20.737Z",
+			"size": 15081
+		},
+		{
+			"section": "advanced",
+			"name": "errors",
+			"filename": "sveltekit-errors.txt",
+			"status": "success",
+			"path": "/docs/kit/errors",
+			"timestamp": "2025-07-22T14:43:22.854Z",
+			"size": 5078
+		},
+		{
+			"section": "advanced",
+			"name": "link-options",
+			"filename": "sveltekit-link-options.txt",
+			"status": "success",
+			"path": "/docs/kit/link-options",
+			"timestamp": "2025-07-22T14:43:24.701Z",
+			"size": 6732
+		},
+		{
+			"section": "advanced",
+			"name": "service-workers",
+			"filename": "sveltekit-service-workers.txt",
+			"status": "success",
+			"path": "/docs/kit/service-workers",
+			"timestamp": "2025-07-22T14:43:26.544Z",
+			"size": 6392
+		},
+		{
+			"section": "advanced",
+			"name": "server-only-modules",
+			"filename": "sveltekit-server-only-modules.txt",
+			"status": "success",
+			"path": "/docs/kit/server-only-modules",
+			"timestamp": "2025-07-22T14:43:28.390Z",
+			"size": 2633
+		},
+		{
+			"section": "advanced",
+			"name": "snapshots",
+			"filename": "sveltekit-snapshots.txt",
+			"status": "success",
+			"path": "/docs/kit/snapshots",
+			"timestamp": "2025-07-22T14:43:30.021Z",
+			"size": 1717
+		},
+		{
+			"section": "advanced",
+			"name": "shallow-routing",
+			"filename": "sveltekit-shallow-routing.txt",
+			"status": "success",
+			"path": "/docs/kit/shallow-routing",
+			"timestamp": "2025-07-22T14:43:32.081Z",
+			"size": 4689
+		},
+		{
+			"section": "advanced",
+			"name": "packaging",
+			"filename": "sveltekit-packaging.txt",
+			"status": "success",
+			"path": "/docs/kit/packaging",
+			"timestamp": "2025-07-22T14:43:33.923Z",
+			"size": 14956
+		},
+		{
+			"section": "best-practices",
+			"name": "auth",
+			"filename": "sveltekit-auth.txt",
+			"status": "success",
+			"path": "/docs/kit/auth",
+			"timestamp": "2025-07-22T14:43:35.759Z",
+			"size": 2105
+		},
+		{
+			"section": "best-practices",
+			"name": "performance",
+			"filename": "sveltekit-performance.txt",
+			"status": "success",
+			"path": "/docs/kit/performance",
+			"timestamp": "2025-07-22T14:43:37.603Z",
+			"size": 9572
+		},
+		{
+			"section": "best-practices",
+			"name": "icons",
+			"filename": "sveltekit-icons.txt",
+			"status": "success",
+			"path": "/docs/kit/icons",
+			"timestamp": "2025-07-22T14:43:39.447Z",
+			"size": 1230
+		},
+		{
+			"section": "best-practices",
+			"name": "images",
+			"filename": "sveltekit-images.txt",
+			"status": "success",
+			"path": "/docs/kit/images",
+			"timestamp": "2025-07-22T14:43:41.292Z",
+			"size": 11031
+		},
+		{
+			"section": "best-practices",
+			"name": "accessibility",
+			"filename": "sveltekit-accessibility.txt",
+			"status": "success",
+			"path": "/docs/kit/accessibility",
+			"timestamp": "2025-07-22T14:43:42.873Z",
+			"size": 5465
+		},
+		{
+			"section": "best-practices",
+			"name": "seo",
+			"filename": "sveltekit-seo.txt",
+			"status": "success",
+			"path": "/docs/kit/seo",
+			"timestamp": "2025-07-22T14:43:44.680Z",
+			"size": 5472
+		},
+		{
+			"section": "appendix",
+			"name": "faq",
+			"filename": "sveltekit-faq.txt",
+			"status": "success",
+			"path": "/docs/kit/faq",
+			"timestamp": "2025-07-22T14:43:46.518Z",
+			"size": 9759
+		},
+		{
+			"section": "appendix",
+			"name": "integrations",
+			"filename": "sveltekit-integrations.txt",
+			"status": "success",
+			"path": "/docs/kit/integrations",
+			"timestamp": "2025-07-22T14:43:48.361Z",
+			"size": 2576
+		},
+		{
+			"section": "appendix",
+			"name": "debugging",
+			"filename": "sveltekit-debugging.txt",
+			"status": "success",
+			"path": "/docs/kit/debugging",
+			"timestamp": "2025-07-22T14:43:49.911Z",
+			"size": 2534
+		},
+		{
+			"section": "appendix",
+			"name": "migrating-to-sveltekit-2",
+			"filename": "sveltekit-migrating-to-sveltekit-2.txt",
+			"status": "success",
+			"path": "/docs/kit/migrating-to-sveltekit-2",
+			"timestamp": "2025-07-22T14:43:51.742Z",
+			"size": 13064
+		},
+		{
+			"section": "appendix",
+			"name": "migrating",
+			"filename": "sveltekit-migrating.txt",
+			"status": "success",
+			"path": "/docs/kit/migrating",
+			"timestamp": "2025-07-22T14:43:53.585Z",
+			"size": 9101
+		},
+		{
+			"section": "appendix",
+			"name": "additional-resources",
+			"filename": "sveltekit-additional-resources.txt",
+			"status": "success",
+			"path": "/docs/kit/additional-resources",
+			"timestamp": "2025-07-22T14:43:55.428Z",
+			"size": 1474
+		},
+		{
+			"section": "appendix",
+			"name": "glossary",
+			"filename": "sveltekit-glossary.txt",
+			"status": "success",
+			"path": "/docs/kit/glossary",
+			"timestamp": "2025-07-22T14:43:56.983Z",
+			"size": 6442
+		},
+		{
+			"section": "reference",
+			"name": "sveltejs-kit",
+			"filename": "sveltekit-sveltejs-kit.txt",
+			"status": "success",
+			"path": "/docs/kit/@sveltejs-kit",
+			"timestamp": "2025-07-22T14:43:58.807Z",
+			"size": 69079
+		},
+		{
+			"section": "reference",
+			"name": "sveltejs-kit-hooks",
+			"filename": "sveltekit-sveltejs-kit-hooks.txt",
+			"status": "success",
+			"path": "/docs/kit/@sveltejs-kit-hooks",
+			"timestamp": "2025-07-22T14:44:00.651Z",
+			"size": 2056
+		},
+		{
+			"section": "reference",
+			"name": "sveltejs-kit-node-polyfills",
+			"filename": "sveltekit-sveltejs-kit-node-polyfills.txt",
+			"status": "success",
+			"path": "/docs/kit/@sveltejs-kit-node-polyfills",
+			"timestamp": "2025-07-22T14:44:02.485Z",
+			"size": 252
+		},
+		{
+			"section": "reference",
+			"name": "sveltejs-kit-node",
+			"filename": "sveltekit-sveltejs-kit-node.txt",
+			"status": "success",
+			"path": "/docs/kit/@sveltejs-kit-node",
+			"timestamp": "2025-07-22T14:44:04.338Z",
+			"size": 739
+		},
+		{
+			"section": "reference",
+			"name": "sveltejs-kit-vite",
+			"filename": "sveltekit-sveltejs-kit-vite.txt",
+			"status": "success",
+			"path": "/docs/kit/@sveltejs-kit-vite",
+			"timestamp": "2025-07-22T14:44:05.964Z",
+			"size": 221
+		},
+		{
+			"section": "reference",
+			"name": "app-environment",
+			"filename": "sveltekit-app-environment.txt",
+			"status": "success",
+			"path": "/docs/kit/$app-environment",
+			"timestamp": "2025-07-22T14:44:07.892Z",
+			"size": 744
+		},
+		{
+			"section": "reference",
+			"name": "app-forms",
+			"filename": "sveltekit-app-forms.txt",
+			"status": "success",
+			"path": "/docs/kit/$app-forms",
+			"timestamp": "2025-07-22T14:44:09.858Z",
+			"size": 2717
+		},
+		{
+			"section": "reference",
+			"name": "app-navigation",
+			"filename": "sveltekit-app-navigation.txt",
+			"status": "success",
+			"path": "/docs/kit/$app-navigation",
+			"timestamp": "2025-07-22T14:44:11.709Z",
+			"size": 7066
+		},
+		{
+			"section": "reference",
+			"name": "app-paths",
+			"filename": "sveltekit-app-paths.txt",
+			"status": "success",
+			"path": "/docs/kit/$app-paths",
+			"timestamp": "2025-07-22T14:44:13.545Z",
+			"size": 1176
+		},
+		{
+			"section": "reference",
+			"name": "app-server",
+			"filename": "sveltekit-app-server.txt",
+			"status": "success",
+			"path": "/docs/kit/$app-server",
+			"timestamp": "2025-07-22T14:44:15.121Z",
+			"size": 1026
+		},
+		{
+			"section": "reference",
+			"name": "app-state",
+			"filename": "sveltekit-app-state.txt",
+			"status": "success",
+			"path": "/docs/kit/$app-state",
+			"timestamp": "2025-07-22T14:44:16.924Z",
+			"size": 2802
+		},
+		{
+			"section": "reference",
+			"name": "app-stores",
+			"filename": "sveltekit-app-stores.txt",
+			"status": "success",
+			"path": "/docs/kit/$app-stores",
+			"timestamp": "2025-07-22T14:44:18.773Z",
+			"size": 2501
+		},
+		{
+			"section": "reference",
+			"name": "env-dynamic-private",
+			"filename": "sveltekit-env-dynamic-private.txt",
+			"status": "success",
+			"path": "/docs/kit/$env-dynamic-private",
+			"timestamp": "2025-07-22T14:44:20.610Z",
+			"size": 878
+		},
+		{
+			"section": "reference",
+			"name": "env-dynamic-public",
+			"filename": "sveltekit-env-dynamic-public.txt",
+			"status": "success",
+			"path": "/docs/kit/$env-dynamic-public",
+			"timestamp": "2025-07-22T14:44:22.454Z",
+			"size": 615
+		},
+		{
+			"section": "reference",
+			"name": "env-static-private",
+			"filename": "sveltekit-env-static-private.txt",
+			"status": "success",
+			"path": "/docs/kit/$env-static-private",
+			"timestamp": "2025-07-22T14:44:24.004Z",
+			"size": 1051
+		},
+		{
+			"section": "reference",
+			"name": "env-static-public",
+			"filename": "sveltekit-env-static-public.txt",
+			"status": "success",
+			"path": "/docs/kit/$env-static-public",
+			"timestamp": "2025-07-22T14:44:25.549Z",
+			"size": 394
+		},
+		{
+			"section": "reference",
+			"name": "lib",
+			"filename": "sveltekit-lib.txt",
+			"status": "success",
+			"path": "/docs/kit/$lib",
+			"timestamp": "2025-07-22T14:44:27.376Z",
+			"size": 407
+		},
+		{
+			"section": "reference",
+			"name": "service-worker",
+			"filename": "sveltekit-service-worker.txt",
+			"status": "success",
+			"path": "/docs/kit/$service-worker",
+			"timestamp": "2025-07-22T14:44:29.213Z",
+			"size": 1687
+		},
+		{
+			"section": "reference",
+			"name": "configuration",
+			"filename": "sveltekit-configuration.txt",
+			"status": "success",
+			"path": "/docs/kit/configuration",
+			"timestamp": "2025-07-22T14:44:31.060Z",
+			"size": 31262
+		},
+		{
+			"section": "reference",
+			"name": "cli",
+			"filename": "sveltekit-cli.txt",
+			"status": "success",
+			"path": "/docs/kit/cli",
+			"timestamp": "2025-07-22T14:44:32.899Z",
+			"size": 708
+		},
+		{
+			"section": "reference",
+			"name": "types",
+			"filename": "sveltekit-types.txt",
+			"status": "success",
+			"path": "/docs/kit/types",
+			"timestamp": "2025-07-22T14:44:34.745Z",
+			"size": 7482
+		}
+	],
+	"failed": [],
+	"statistics": {
+		"total": 64,
+		"successful": 64,
+		"failed": 0
+	}
+}
